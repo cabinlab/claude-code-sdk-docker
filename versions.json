@@ -1,7 +1,7 @@
 {
-  "claude-agent-sdk-cli": "0.3.333",
-  "claude-code-cli": "2.1.333",
+  "claude-agent-sdk-cli": "0.3.334",
+  "claude-code-cli": "2.1.334",
   "claude-agent-sdk-python": "0.2.189",
-  "last_updated": "2026-12-01",
-  "last_check": "2026-12-01"
+  "last_updated": "2026-12-02",
+  "last_check": "2026-12-02"
 }
