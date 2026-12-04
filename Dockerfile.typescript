@@ -1,7 +1,7 @@
 # Stage 1: Build dependencies
-# Build Date: 2026-12-02
-# Claude Code CLI: @anthropic-ai/claude-code ~v2.1.334
-# Claude Agent SDK: @anthropic-ai/claude-agent-sdk ~v0.3.334
+# Build Date: 2026-12-04
+# Claude Code CLI: @anthropic-ai/claude-code ~v2.1.336
+# Claude Agent SDK: @anthropic-ai/claude-agent-sdk ~v0.3.336
 FROM node:22-slim AS builder
 
 # Install build dependencies
