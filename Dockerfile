@@ -1,7 +1,7 @@
 # Multi-language Claude Agent SDK container
 # Supports both TypeScript/JavaScript and Python
-# Build Date: 2026-12-18
-# Python SDK: claude-agent-sdk ~v0.2.199
+# Build Date: 2026-12-19
+# Python SDK: claude-agent-sdk ~v0.2.200
 # Inherits Claude Agent SDK CLI from base TypeScript image
 
 # Stage 1: Build Python dependencies
