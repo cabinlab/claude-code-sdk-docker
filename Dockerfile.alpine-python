@@ -1,6 +1,6 @@
 # Alpine Python extension - adds Python SDK to Alpine base
-# Build Date: 2026-12-23
-# Python SDK: claude-agent-sdk ~v0.2.204
+# Build Date: 2026-12-24
+# Python SDK: claude-agent-sdk ~v0.2.205
 # Inherits Claude Agent SDK CLI from base Alpine image
 
 # Build argument for base image (defaults to published alpine image)
